@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#d8f3dc"/><stop offset="1" stop-color="#52b788"/></linearGradient></defs>
+  <rect width="400" height="560" rx="26" fill="url(#bg)"/>
+  <circle cx="200" cy="225" r="120" fill="#fff" opacity=".82"/>
+  <path d="M91 295q53-38 106 0v93H91zM197 295q53-38 106 0v93H197z" fill="#fff"/>
+  <path d="M197 298v95" stroke="#32845b" stroke-width="7"/>
+  <path d="M125 262l35-55 27 39 34-66 53 82z" fill="#2d6a4f"/>
+  <circle cx="100" cy="132" r="10" fill="#fff"/><circle cx="300" cy="124" r="8" fill="#fff"/><circle cx="325" cy="245" r="7" fill="#fff"/>
+  <path d="M0 412q100-60 200 0t200-3v151H0z" fill="#286347"/>
+  <text x="200" y="458" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="29" font-weight="700">Build your future</text>
+  <text x="200" y="502" text-anchor="middle" fill="#d8f3dc" font-family="system-ui,sans-serif" font-size="20">AGES 20–24</text>
+</svg>

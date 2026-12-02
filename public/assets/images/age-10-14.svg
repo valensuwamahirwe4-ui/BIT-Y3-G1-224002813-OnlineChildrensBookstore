@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#ffe0b2"/><stop offset="1" stop-color="#f4a261"/></linearGradient></defs>
+  <rect width="400" height="560" rx="26" fill="url(#bg)"/>
+  <circle cx="310" cy="105" r="48" fill="#fff3b0"/>
+  <path d="M0 365q100-65 200 0t200-5v200H0z" fill="#d96845"/>
+  <path d="M82 220q58-53 116 0v135H82zM199 220q58-53 116 0v135h-117z" fill="#fffaf0"/>
+  <path d="M199 224v137" stroke="#e76f51" stroke-width="8"/>
+  <path d="M65 135l10-25 10 25 25 10-25 10-10 25-10-25-25-10z" fill="#fff"/>
+  <text x="200" y="440" text-anchor="middle" fill="#713f3f" font-family="system-ui,sans-serif" font-size="29" font-weight="700">Curious minds</text>
+  <text x="200" y="484" text-anchor="middle" fill="#713f3f" font-family="system-ui,sans-serif" font-size="20">AGES 10–14</text>
+</svg>
